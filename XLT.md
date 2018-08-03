@@ -1,5 +1,3 @@
-# XLT
-
 XLT is a labeling tool that generates KITTI label files in real time as images are being labelled. It provides a simple but effective interface for quick and accurate labeling.
 
 ## Usage
