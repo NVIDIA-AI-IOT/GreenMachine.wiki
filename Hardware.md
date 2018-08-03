@@ -1,5 +1,3 @@
-# Hardware
-
 For our hardware setup, we used:
 
 * [NVIDIA Jetson TX2](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems-dev-kits-modules/)
