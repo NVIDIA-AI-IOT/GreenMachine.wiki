@@ -18,14 +18,14 @@ However, it is possible to construct a working setup without these specific comp
 
 A look at our final setup:
 
-![Green Machine Hardware Setup](https://imgur.com/fPIYxXq)
+![Green Machine Hardware Setup](https://i.imgur.com/fPIYxXq.jpg)
 
 Ricom 5mm MIPI Camera Module
 
-![The camera](https://imgur.com/crIud0y)
+![The camera](https://i.imgur.com/crIud0y.jpg)
 
 Top-down setup
 
-![Top down](https://imgur.com/73IhuXv)
+![Top down](https://i.imgur.com/73IhuXv.jpg)
 
 
