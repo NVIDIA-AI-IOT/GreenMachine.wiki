@@ -10,13 +10,12 @@ To conclude this user guide, we've provided some examples to help you visualize 
 ### Demos
 
 ![Working - image 1](https://i.imgur.com/CIUXDZt.jpg)
-![Working - image 2](https://i.imgur.com/O4THRUX.jpg)
 
 ### From Start to Finish
 
 A quick look at our development process, including early hardware setup prototypes and inferencing on inaccurate models. 
 
-![Black cart setup](https://i.imgur.com/KbWrL6E.jpg)![Also black cart setup](https://i.imgur.com/SdGZoBU.jpg)
+![Black cart setup](https://i.imgur.com/KbWrL6E.jpg)
 
 This was our first hardware setup, designed less for stability or aesthetics and more for utility in collecting early data and testing early models. In this version, there was no bounding box projection - we tested the model by inferencing and viewing the results on a computer screen.
 
