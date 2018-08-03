@@ -64,7 +64,7 @@ $ export PYTHONPATH=$PYTHONPATH:`pwd`:`pwd`/slim
  ```
  ${PIPELINE_CONFIG_PATH} should point to the configuration file edited in step 6. The ${MODEL_DIR} should point to the folder created in step 11. ${NUM_TRAIN_STEPS} and ${NUM_EVAL_STEPS} should equal the number of the steps the model should be trained and evaluated for, respectively.
 
-
+______
 
 ### trash_label_map.pbtxt
 ```
