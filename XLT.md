@@ -16,7 +16,7 @@ To start XLT, just run `XLT.py` in `GreenMachine/XLT/src/`.
 
 `1-9` - Switches the current class to that number
 
-As soon as a label turns from green to it's class color, it's been saved to the label file.
+As soon as a label turns from green to its class color, it has been saved to the label file.
 
 ### Convert to TFRecord
 
