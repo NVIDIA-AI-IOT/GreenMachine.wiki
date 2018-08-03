@@ -13,3 +13,5 @@ GreenMachine was made over 7 weeks as part of the High School Jetson Intern prog
 [Demos](https://github.com/NVIDIA-Jetson/GreenMachine/wiki/Demos) - Links and guides for GreenMachine demos and examples.
 
 [XLT](https://github.com/NVIDIA-Jetson/GreenMachine/wiki/XLT) - Information on XLT, the custom labeling tool made as a part of the GreenMachine project.
+
+![Happy product](https://i.imgur.com/uTulfOn.jpg)
