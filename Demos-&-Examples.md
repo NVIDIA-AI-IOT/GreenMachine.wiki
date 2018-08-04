@@ -25,7 +25,7 @@ The final hardware setup was designed to be entirely modular, carrying all the e
 
  | 
 -|-
-![QR-1](https://i.imgur.com/VXZK1Vl.jpg?1)|![QR-2](https://i.imgur.com/DpHEenm.jpg?1)
+![QR-1](https://i.imgur.com/VXZK1Vl.jpg?2)|![QR-2](https://i.imgur.com/DpHEenm.jpg?2)
 
 
 
