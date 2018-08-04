@@ -1,4 +1,4 @@
-To conclude this user guide, we've provided some examples to help you visualize the setup, along with some snapshots of our process for fun.
+Here are some examples to help you visualize the setup, along with some snapshots of our process for fun.
 
 ### Green Machine in Action
 
